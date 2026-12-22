@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#172b2b">
+<title>Tenochtitlan 1519 — Maya street explorer</title>
+<style>
+:root{color-scheme:dark;font-family:Inter,ui-sans-serif,system-ui,sans-serif}*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#172b2b}canvas{display:block;width:100%;height:100%;touch-action:none}#ui{position:fixed;inset:0;pointer-events:none;color:#fff;text-shadow:0 1px 12px #152322}header{position:absolute;top:22px;left:24px}h1{font:600 21px Georgia,serif;letter-spacing:.04em;margin:0 0 5px}header small{color:#e1d4b7;letter-spacing:.16em;text-transform:uppercase;font-size:10px}#help{position:absolute;bottom:22px;left:24px;padding:12px 15px;border:1px solid #ffffff42;background:#142521b8;border-radius:9px;font-size:12px;line-height:1.7;backdrop-filter:blur(8px)}kbd{font:600 11px ui-monospace,monospace;padding:3px 6px;border:1px solid #ffffff55;border-radius:4px;background:#ffffff12}#hint{position:absolute;bottom:25px;right:24px;text-align:right;font-size:12px;color:#f0dfbb}#start{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(#101d1c88,#101d1caa);pointer-events:auto;transition:opacity .5s}#start[hidden]{display:none}.panel{max-width:480px;margin:20px;padding:28px 32px;border:1px solid #e4d1a455;border-radius:14px;background:#172824ed;box-shadow:0 20px 80px #0008;text-align:center}.panel h2{font:500 30px Georgia,serif;margin:0 0 10px}.panel p{color:#d5d0c1;line-height:1.6;font-size:14px}.panel button{margin-top:12px;padding:12px 22px;border:0;border-radius:6px;background:#d4ae70;color:#18221d;font-weight:700;cursor:pointer}#crosshair{position:absolute;left:50%;top:50%;width:5px;height:5px;border-radius:50%;background:#fff8;transform:translate(-50%,-50%);opacity:0}
+</style>
+</head>
+<body>
+<canvas id="world" aria-label="Walk through a reconstruction of Tenochtitlan in 1519"></canvas>
+<div id="ui">
+<header><h1>Tenochtitlan</h1><small>Lake Texcoco · 1519 · Street-level exploration</small></header>
+<div id="help"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Walk · Mouse look · <kbd>Shift</kbd> Move faster · <kbd>Esc</kbd> Release mouse</div>
+<div id="hint">A living city on the lake</div><div id="crosshair"></div>
+</div>
+<div id="start"><div class="panel"><h2>Among the canals</h2><p>Explore an imagined street in the Mexica capital in 1519, from the perspective of an adult Maya woman who has made her home in the city. The clothing is a historically inspired everyday reconstruction, not a claim that all Maya or Mexica women dressed alike.</p><p>Click to enter. Use WASD to walk and move the mouse to look around.</p><button id="enter">Enter the city</button></div></div>
+<script type="module" src="./src/maya-explorer.js"></script>
+</body>
+</html>
