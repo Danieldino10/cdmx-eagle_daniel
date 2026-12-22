@@ -71,7 +71,7 @@ const blouseTrim=box(torso,.58,.08,.04,red,0,.67,.2);
 for(let i=0;i<5;i++)box(torso,.018,.2,.025,red,-.18+i*.09,.45,.205);
 // Arms and legs, animated with a natural walking cycle.
 const limbs=[];
-function limb(parent,a,b,r1,r2,material){const group=new THREE.Group();group.position.set(...a);parent.add(group);const length=Math.hypot(b[0]-a[0],b[1]-a[1],b[2]-a[2]);const mesh=cylinder(group,r2,r1,length,material,0,-length/2,0,10);mesh.rotation.x=Math.PI;return group}
+function limb(parent,a,b,r1,r2,material){const group=new THREE.Group();group.position.set(...a);parent.add(group);const length=Math.hypot(b[0]-a[0],b[1]-a[1],b[2]-a[2]);const mesh=cylinder(group,r2,r1,length,material,0,-length/2,0,10);return group}
 for(const side of [-1,1]){
  const arm=new THREE.Group();arm.position.set(side*.34,1.72,0);torso.add(arm);limbs.push({g:arm,phase:side*Math.PI,kind:'arm'});limb(arm,[0,0,0],[side*.04,-.53,.02],.105,.075,skin);
  const hand=ell(arm,side*.04,-.56,.04,.09,.11,.08,skin);
