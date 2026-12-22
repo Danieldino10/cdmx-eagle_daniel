@@ -5,7 +5,7 @@ const root = 'dist/'
 cpSync('notices',root+'notices',{recursive:true})
 cpSync('LICENSE',root+'LICENSE.txt')
 cpSync('CREDITS.md',root+'CREDITS.txt')
-const file = root+'index.html'
+const file = root+'eagle-flight.html'
 const index=await flightAssets(root)
 const html = readFileSync(file,'utf8').replace('</head>',
   '<script id="flight-assets" type="application/json">'+JSON.stringify(index)+'</script>\n</head>')
