@@ -9,6 +9,8 @@ import { createPrecinct } from './precinct.js';
 import { createLife } from './life.js';
 import { heights } from './flight.js';
 import { film } from './finish.js';
+import femaleModelUrl from '../art/mh/high-poly.obj?url';
+import femaleTextureUrl from '../art/mh/young_lightskinned_female_diffuse3.png?url';
 
 const $=id=>document.getElementById(id);
 const canvas=$('world');
@@ -67,10 +69,10 @@ cyl(fallback,.24,.2,.42,woven,0,1.38,-.3);
 // MakeHuman mesh and its supplied diffuse texture. OBJ assets are CC0.
 const loader=new OBJLoader();
 const textureLoader=new THREE.TextureLoader();
-const femaleTexture=textureLoader.load('../art/mh/young_lightskinned_female_diffuse3.png');
+const femaleTexture=textureLoader.load(femaleTextureUrl);
 femaleTexture.colorSpace=THREE.SRGBColorSpace;
 femaleTexture.anisotropy=8;
-loader.load('../art/mh/high-poly.obj',object=>{
+loader.load(femaleModelUrl,object=>{
  const bounds=new THREE.Box3().setFromObject(object);
  const size=bounds.getSize(new THREE.Vector3());
  const center=bounds.getCenter(new THREE.Vector3());
